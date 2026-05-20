@@ -56,7 +56,10 @@ runs/
 static/annotated/
 static/videos/
 static/original/
+static/uploads/
+static/results/
 quarantine/
+storage/
 
 # ==================================
 # Vue 前端相关
